@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parcours académique | Amal Boudawara</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a href="index.html" class="logo"><span class="logo-icon">&gt;_</span>Amal Boudawara</a>
+  <nav aria-label="Navigation principale">
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li class="dropdown"><a href="#">Parcours ▾</a>
+        <ul class="submenu">
+          <li><a href="parcours.html">Académique</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="stages.html">Stages</a></li>
+          <li><a href="matieres.html">Matières &amp; projets</a></li>
+        </ul></li>
+      <li class="dropdown"><a href="#">Vie ▾</a>
+        <ul class="submenu">
+          <li><a href="manifestations.html">Manifestations</a></li>
+          <li><a href="passions.html">Passions</a></li>
+        </ul></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="temoignage.html">Témoignage IIT</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="header-right">
+    <a href="https://github.com/amalboudawara20-ui" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a><a href="mailto:amalboudawara20@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg></a><a href="https://www.linkedin.com" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg></a>
+    <button class="theme-btn" aria-label="Changer de thème" onclick="changerTheme()">🌓</button>
+  </div>
+</header>
+<main>
+<section class="parcours-page">
+  <h1>À propos de <span>moi</span></h1>
+ 
+
+  <div class="parcours-grille">
+<img class="parcours-photo" src="images/Amal-boudawara.jpg" alt="Photo d'Amal Boudawara">
+    <div>
+      <h2 class="parcours-nom">Amal <span>Boudawara</span></h2>
+      <p class="parcours-metier">Développeuse Informatique</p>
+      <p>Titulaire d'une licence en Informatique de Gestion (Business Intelligence) de l'ISAAS de Sfax, actuellement en 1<sup>re</sup> année Génie Informatique à l'IIT.</p>
+      <a class="btn" href="CV_Amal_Boudawara.pdf" download>⬇ Télécharger mon CV</a>
+    </div>
+  </div>
+
+ <div class="grid3">
+
+ 
+  <article class="info-card bleu">
+    <h3>📜 Formation professionnelle</h3>
+
+    <div class="parcours-bloc">
+      <h4>Formation IA et Python <span class="date">07/2025 – 09/2025</span></h4>
+      <div class="parcours-detail">
+        <p>CSF, Sfax. Bases de la programmation Python, scripts, petits projets pratiques et concepts fondamentaux de l'intelligence artificielle.</p>
+        <a class="btn" href="images/certif-ia.jpg">Voir le certificat</a>
+      </div>
+    </div>
+
+    
+  </article>
+
+  
+  <article class="info-card vert">
+    <h3>🎓 Diplômes</h3>
+
+    <div class="parcours-bloc">
+      <h4>Génie Informatique (IIT) <span class="date">2026 – présent</span></h4>
+      <div class="parcours-detail"><p>Institut International de Technologie, Sfax. 1<sup>re</sup> année.</p></div>
+    </div>
+
+    <div class="parcours-bloc">
+      <h4>Licence Informatique de Gestion <span class="date">2023 – 2026</span></h4>
+      <div class="parcours-detail">
+        <p>ISAAS Sfax, Université de Sfax. Spécialisation Business Intelligence.</p>
+        <a class="btn" href="images/licence.jpeg">Voir l’attestation</a>
+      </div>
+    </div>
+
+    <div class="parcours-bloc">
+      <h4>Baccalauréat <span class="date">2023</span></h4>
+      <div class="parcours-detail">
+        <p>Lycée Khalij, Sfax. Section Économie et Gestion.</p>
+        <a class="btn" href="images/bac.jpg">Voir le diplôme</a>
+      </div>
+    </div>
+  </article>
+
+    
+
+
+
+
+
+
+    <article class="info-card violet">
+      <h3>🌍  langues</h3>
+      <div class="ligne">
+  <span class="parcours-langue"><img class="parcours-drapeau" src="https://flagcdn.com/w40/tn.png" alt="Drapeau de la Tunisie"> Arabe</span>
+  <span class="date">Langue maternelle</span>
+</div>
+<div class="ligne">
+  <span class="parcours-langue"><img class="parcours-drapeau" src="https://flagcdn.com/w40/fr.png" alt="Drapeau de la France"> Français</span>
+  <span class="date">Courant</span>
+</div>
+<div class="ligne">
+  <span class="parcours-langue"><img class="parcours-drapeau" src="https://flagcdn.com/w40/gb.png" alt="Drapeau du Royaume-Uni"> Anglais</span>
+  <span class="date">Intermédiaire</span>
+</div>
+<div class="ligne">
+  <span class="parcours-langue"><img class="parcours-drapeau" src="https://flagcdn.com/w40/it.png" alt="Drapeau de l'Italie"> Italien</span>
+  <span class="date">Débutant</span>
+</div>
+
+  </article>
+  </div>
+</section>
+</main>
+<footer><p>© 2026 Amal Boudawara · IIT</p></footer>
+<script src="js/theme.js"></script>
+</body>
+</html>

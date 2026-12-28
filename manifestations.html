@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manifestations | Amal Boudawara</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a href="index.html" class="logo"><span class="logo-icon">&gt;_</span>Amal Boudawara</a>
+  <nav aria-label="Navigation principale">
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li class="dropdown"><a href="#">Parcours ▾</a>
+        <ul class="submenu">
+          <li><a href="parcours.html">Académique</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="stages.html">Stages</a></li>
+          <li><a href="matieres.html">Matières &amp; projets</a></li>
+        </ul></li>
+      <li class="dropdown"><a href="#">Vie ▾</a>
+        <ul class="submenu">
+          <li><a href="manifestations.html">Manifestations</a></li>
+          <li><a href="passions.html">Passions</a></li>
+        </ul></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="temoignage.html">Témoignage IIT</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="header-right">
+    <a href="https://github.com/amalboudawara20-ui" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a><a href="mailto:amalboudawara20@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg></a><a href="https://www.linkedin.com" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg></a>
+    <button class="theme-btn" aria-label="Changer de thème" onclick="changerTheme()">🌓</button>
+  </div>
+</header>
+<main>
+<section class="manifestations-page">
+  <h1>Manifestations &amp; <span class="grad">événements</span></h1>
+  <p class="sous-titre">Les événements, formations et journées auxquels j'ai participé</p>
+
+  <h2 class="titre-section">🔬 Manifestations scientifiques</h2>
+  <div class="grid3 bleu">
+
+    <article class="manifestations-carte">
+      <div class="manifestations-image">
+     <img src="images/illu-journee.jpg" alt="Journées scientifiques">
+      </div>
+      <div class="manifestations-texte">
+        <h3>Journées scientifiques</h3>
+        <p>Présentations de travaux de recherche et échanges avec des enseignants et des chercheurs.</p>
+        <p class="manifestations-infos">📍 Sfax</p>
+      </div>
+    </article>
+
+    <article class="manifestations-carte">
+      <div class="manifestations-image">
+        <img src="images/manif-conference.jpg" alt="Conférences informatiques" onerror="this.style.display='none'">
+        <span class="manifestations-icone">🎤</span>
+      </div>
+      <div class="manifestations-texte">
+        <h3>Conférences informatiques</h3>
+        <p>Conférences sur les nouvelles technologies et les tendances du numérique.</p>
+      </div>
+    </article>
+
+    <article class="manifestations-carte">
+      <div class="manifestations-image">
+        <img src="images/manif-seminaire.jpg" alt="Séminaires universitaires" onerror="this.style.display='none'">
+        <span class="manifestations-icone">🎓</span>
+      </div>
+      <div class="manifestations-texte">
+        <h3>Séminaires universitaires</h3>
+        <p>Séminaires organisés par l'université pour élargir les connaissances des étudiants.</p>
+      </div>
+    </article>
+
+    <article class="manifestations-carte">
+      <div class="manifestations-image">
+        <img src="images/manif-techno.jpg" alt="Journées technologiques" onerror="this.style.display='none'">
+      </div>
+      <div class="manifestations-texte">
+        <h3>Journées technologiques</h3>
+        <p>Démonstrations de projets et d'innovations technologiques.</p>
+        <p class="manifestations-infos">📍 Sfax</p>
+      </div>
+    </article>
+
+  </div>
+
+
+  <h2 class="titre-section">📘 Journées de formation</h2>
+  <div class="grid3 vert">
+
+    <article class="manifestations-carte">
+      <div class="manifestations-image">
+        <img src="images/formation-python.jpg" alt="Formation Python" onerror="this.style.display='none'">
+        <span class="manifestations-icone">🐍</span>
+      </div>
+      <div class="manifestations-texte">
+        <h3>Formation en Python</h3>
+        <p>Bases de la programmation, scripts et petits projets pratiques.</p>
+      </div>
+    </article>
+
+    <article class="manifestations-carte">
+      <div class="manifestations-image">
+        <img src="images/formation-ia.jpg" alt="Formation en intelligence artificielle" onerror="this.style.display='none'">
+        <span class="manifestations-icone">🤖</span>
+      </div>
+      <div class="manifestations-texte">
+        <h3>Formation en Intelligence Artificielle</h3>
+        <p>Découverte des concepts fondamentaux de l'IA et de ses applications.</p>
+      </div>
+    </article>
+
+    <article class="manifestations-carte">
+      <div class="manifestations-image">
+        <img src="images/formation-web.jpg" alt="Formation en développement web" onerror="this.style.display='none'">
+        <span class="manifestations-icone">🌐</span>
+      </div>
+      <div class="manifestations-texte">
+        <h3>Formation en développement Web</h3>
+        <p>HTML, CSS, JavaScript et frameworks pour créer des sites modernes.</p>
+      </div>
+    </article>
+
+  </div>
+
+  
+  <h2 class="titre-section">🏛️ Événements universitaires</h2>
+  <div class="grid3 violet">
+
+    <article class="manifestations-carte">
+      <div class="manifestations-image">
+        <img src="images/illu-portes.jpg" alt="Journées portes ouvertes" onerror="this.style.display='none'">
+      </div>
+      <div class="manifestations-texte">
+        <h3>Journées portes ouvertes</h3>
+        <p>- Nom : Les Journées Scientifiques de l'IIT – 1ère édition
+            - Date : 22 avril 2026
+            - Lieu : Amphithéâtre Nelson Mandela, Sfax
+           - Thème : Compétences de demain, IA et durabilité.</p>
+        <p class="manifestations-infos">📍 Sfax</p>
+      </div>
+    </article>
+
+    <article class="manifestations-carte">
+      <div class="manifestations-image">
+        <img src="images/event-competition.jpg" alt="Compétitions informatiques" onerror="this.style.display='none'">
+        <span class="manifestations-icone">🏆</span>
+      </div>
+      <div class="manifestations-texte">
+        <h3>Compétitions informatiques</h3>
+        <p>Concours de programmation et défis techniques entre étudiants.</p>
+      </div>
+    </article>
+
+    <article class="manifestations-carte">
+      <div class="manifestations-image">
+        <img src="images/event-iit.jpg" alt="Événements organisés par l'IIT" onerror="this.style.display='none'">
+        <span class="manifestations-icone">🏫</span>
+      </div>
+      <div class="manifestations-texte">
+        <h3>Événements organisés par l'IIT</h3>
+        <p>Activités et rencontres organisées par l'Institut International de Technologie.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+</main>
+<footer><p>© 2026 Amal Boudawara · IIT</p></footer>
+<script src="js/theme.js"></script>
+</body>
+</html>

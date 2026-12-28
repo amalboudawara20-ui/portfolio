@@ -1,0 +1,409 @@
+/* ===== COMMUN ===== */
+:root {
+    --bg: #f5f7ff;
+    --text: #1e1b4b;
+    --card: #ffffff;
+    --primary: #6366f1;
+}
+body.dark {
+    --bg: #0f172a;
+    --text: #e2e8f0;
+    --card: #1e293b;
+    --primary: #818cf8;
+}
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 110px 20px 40px;
+}
+h2, a {
+    color: var(--primary);
+}
+svg {
+    width: 24px;
+    height: 24px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+/* ===== MENU ===== */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 40px;
+    background: var(--bg);
+    z-index: 1;
+}
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+    text-decoration: none;
+    color: var(--text);
+}
+.logo-icon {
+    border: 2px solid var(--primary);
+    color: var(--primary);
+    border-radius: 8px;
+    padding: 2px 8px;
+    margin-right: 10px;
+}
+nav {
+    background: var(--card);
+    border-radius: 30px;
+    padding: 6px;
+}
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+nav a {
+    display: block;
+    padding: 8px 16px;
+    border-radius: 30px;
+    text-decoration: none;
+    color: var(--text);
+}
+nav a:hover {
+    background: var(--primary);
+    color: white;
+}
+.dropdown {
+    position: relative;
+}
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 200px;
+    background: var(--card);
+    border-radius: 16px;
+    padding: 8px;
+}
+.dropdown:hover .submenu {
+    display: block;
+}
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.header-right a {
+    color: var(--text);
+}
+.theme-btn {
+    border: 1px solid var(--primary);
+    background: var(--card);
+    border-radius: 30px;
+    padding: 4px 14px;
+    cursor: pointer;
+}
+
+/* ===== ELEMENTS PARTAGES ===== */
+.btn {
+    display: inline-block;
+    padding: 12px 26px;
+    background: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+    cursor: pointer;
+}
+.grad {
+    color: #a855f7;
+}
+.sous-titre {
+    text-align: center;
+}
+.titre-section {
+    margin: 50px 0 20px;
+    color: var(--text);
+}
+.grid3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+.info-card {
+    background: var(--card);
+    padding: 24px;
+    border-radius: 24px;
+    border-top: 5px solid var(--c);
+}
+.info-card h2 {
+    margin: 0;
+    color: var(--text);
+}
+.info-card h3 {
+    color: var(--c);
+    margin-top: 0;
+}
+.bleu {
+    --c: #6366f1;
+}
+.vert {
+    --c: #10b981;
+}
+.violet {
+    --c: #ec4899;
+}
+.orange {
+    --c: #f97316;
+}
+.cyan {
+    --c: #06b6d4;
+}
+.ligne {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    margin-bottom: 10px;
+    background: var(--bg);
+    border-radius: 12px;
+}
+.date {
+    font-size: 0.9rem;
+}
+
+/* ===== GRAND CADRE DES PAGES ===== */
+.parcours-page, .competences-page, .stages-page, .matieres-page, .manifestations-page, .temoignage-page {
+    background: var(--card);
+    border-radius: 28px;
+    padding: 40px 24px;
+}
+.competences-page, .stages-page, .matieres-page, .manifestations-page {
+    background: linear-gradient(135deg, #eef2ff, #fdf2f8, #ecfeff);
+}
+body.dark .competences-page, body.dark .stages-page, body.dark .matieres-page, body.dark .manifestations-page {
+    background: var(--card);
+}
+h1 {
+    text-align: center;
+}
+
+/* ===== ACCUEIL et CONTACT ===== */
+.accueil-boite, .contact-boite {
+    background: #1e1b4b;
+    color: white;
+    border-radius: 28px;
+    padding: 40px;
+}
+.accueil-grille, .contact-grille {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+.accueil-titre {
+    color: #a5f3fc;
+    border: 2px solid #818cf8;
+    border-radius: 18px;
+    padding: 16px;
+}
+.social {
+    display: flex;
+    gap: 16px;
+    margin: 24px 0;
+}
+.social a {
+    color: white;
+    border: 1px solid #818cf8;
+    border-radius: 12px;
+    padding: 10px 12px;
+}
+.accueil-video video {
+    width: 100%;
+    border-radius: 14px;
+}
+
+/* ===== FORMULAIRES ===== */
+form {
+    background: var(--card);
+    color: var(--text);
+    padding: 20px;
+    border-radius: 16px;
+}
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 14px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+/* ===== PARCOURS ===== */
+.parcours-grille {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+.parcours-photo {
+    width: 280px;
+    border-radius: 30px;
+    border: 4px solid #818cf8;
+}
+.parcours-metier {
+    color: #8b5cf6;
+    font-size: 1.3rem;
+}
+.parcours-bloc {
+    background: var(--bg);
+    border-radius: 14px;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+}
+.parcours-drapeau {
+    width: 32px;
+    margin-right: 10px;
+}
+
+/* ===== COMPETENCES ===== */
+.competences-liste {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+}
+.competences-carte {
+    text-align: center;
+}
+.competences-carte img {
+    width: 64px;
+    height: 64px;
+}
+
+/* ===== STAGES ===== */
+.stages-poste {
+    color: var(--c);
+    font-weight: bold;
+}
+.stages-tags span {
+    display: inline-block;
+    border: 1px solid var(--c);
+    color: var(--c);
+    border-radius: 30px;
+    padding: 4px 14px;
+    margin: 4px;
+}
+
+/* ===== MATIERES ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card);
+}
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid var(--bg);
+    text-align: left;
+}
+th {
+    background: var(--primary);
+    color: white;
+}
+
+/* ===== MANIFESTATIONS ===== */
+.manifestations-carte {
+    background: var(--card);
+    border-radius: 20px;
+    overflow: hidden;
+}
+.manifestations-image {
+    position: relative;
+    height: 170px;
+    background: var(--c);
+}
+.manifestations-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.manifestations-texte {
+    padding: 20px;
+}
+.manifestations-icone {
+    position: absolute;
+    left: 16px;
+    bottom: 14px;
+    font-size: 1.5rem;
+}
+
+/* ===== QUIZ ===== */
+.quiz-question label {
+    display: block;
+}
+.quiz-question input {
+    width: auto;
+}
+#resultat {
+    text-align: center;
+    font-size: 2rem;
+}
+
+/* ===== TEMOIGNAGE ===== */
+body.temoignage {
+    background-image: url("../images/iit-campus.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+.temoignage-points {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+.temoignage-point {
+    background: var(--bg);
+    padding: 20px;
+    border-left: 4px solid var(--primary);
+    border-radius: 8px;
+}
+.temoignage-phrase {
+    text-align: center;
+    font-size: 2rem;
+}
+
+/* ===== TELEPHONE ===== */
+@media (max-width: 900px) {
+    header {
+        position: static;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 12px;
+    }
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    main {
+        padding-top: 20px;
+    }
+    .accueil-grille, .contact-grille, .temoignage-points {
+        grid-template-columns: 1fr;
+    }
+    .parcours-grille {
+        flex-direction: column;
+    }
+}
